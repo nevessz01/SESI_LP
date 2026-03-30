@@ -4,9 +4,9 @@ int main() {
     int num1, num2;
     char operador;
 
-    // Exibe o menu de opções
+ 
     printf("Escolha a operação (+, -, *, /): ");
-    scanf(" %c", &operador);  // O espaço antes de %c é para capturar corretamente o caractere
+    scanf(" %c", &operador);
 
     printf("Digite o primeiro número: ");
     scanf("%d", &num1);
@@ -14,7 +14,7 @@ int main() {
     printf("Digite o segundo número: ");
     scanf("%d", &num2);
 
-    // Executa a operação selecionada
+  
     switch (operador) {
         case '+':
             printf("%d + %d = %d\n", num1, num2, num1 + num2);
