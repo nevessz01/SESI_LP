@@ -1,17 +1,18 @@
 #include <stdio.h>
 
 int main() {
-      int num1, num2, soma;
-
-    printf("Digite o primeiro numero: ");
-    scanf("%i", &num1);
     
-    printf("Digite o segundo numero: ");
-    scanf("%i", &num2);
-
-    soma = num1 + num2;
-
-    printf("A soma é:%i\n", soma);
-
+    int numero;
+    
+    printf("Digite um numero:");
+    scanf("%d" , &numero);
+    
+    if (numero & 2 == 0) {
+        printf("O numero %d é par.\n" , numero);
+    } else {
+        printf("O numero %d é impar.\n" , numero);
+    }
+    
     return 0;
+    
 }
