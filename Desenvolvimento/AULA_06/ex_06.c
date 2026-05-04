@@ -1,21 +1,22 @@
 #include <stdio.h>
 
 int main() {
-    int v[10];
-    int i, positivos = 0;
+    int m[4][4], maior, menor;
 
-    for(i = 0; i < 10; i++) {
-        printf("Digite o numero %d: ", i + 1);
-        scanf("%d", &v[i]);
-    }
+    for(int i = 0; i < 4; i++){
+        for(int j = 0; j < 4; j++){
+            scanf("%d", &m[i][j]);
 
-    for(i = 0; i < 10; i++) {
-        if(v[i] > 0) {
-            positivos++;
+            if(i == 0 && j == 0){
+                maior = menor = m[i][j];
+            } else {
+                if(m[i][j] > maior) maior = m[i][j];
+                if(m[i][j] < menor) menor = m[i][j];
+            }
         }
     }
 
-    printf("\nQuantidade de numeros positivos: %d\n", positivos);
+    printf("Maior: %d\nMenor: %d\n", maior, menor);
 
     return 0;
 }

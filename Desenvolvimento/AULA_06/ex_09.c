@@ -1,26 +1,24 @@
 #include <stdio.h>
 
 int main() {
-    int v[10];
-    int i;
+    int m[5][5];
 
-    for(i = 0; i < 10; i++) {
-        printf("Digite o numero %d: ", i + 1);
-        scanf("%d", &v[i]);
-    }
+    for(int i = 0; i < 5; i++){
+        for(int j = 0; j < 5; j++){
+            scanf("%d", &m[i][j]);
 
-    for(i = 0; i < 10; i++) {
-        if(v[i] < 0) {
-            v[i] = 0;
+            if(m[i][j] < 0){
+                m[i][j] = 0;
+            }
         }
     }
 
-    printf("\nValores apos substituicao:\n");
-    for(i = 0; i < 10; i++) {
-        printf("%d ", v[i]);
+    for(int i = 0; i < 5; i++){
+        for(int j = 0; j < 5; j++){
+            printf("%d ", m[i][j]);
+        }
+        printf("\n");
     }
-
-    printf("\n");
 
     return 0;
 }

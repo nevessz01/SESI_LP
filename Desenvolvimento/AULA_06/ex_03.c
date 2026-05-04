@@ -1,16 +1,19 @@
 #include <stdio.h>
 
 int main() {
-    int v[8];
-    int i, soma = 0;
+    int m[3][3];
 
-    for(i = 0; i < 8; i++) {
-        printf("Digite o numero %d: ", i + 1);
-        scanf("%d", &v[i]);
-        soma += v[i];
+    // leitura da matriz
+    for(int i = 0; i < 3; i++){
+        for(int j = 0; j < 3; j++){
+            scanf("%d", &m[i][j]);
+        }
     }
 
-    printf("\nSoma dos elementos: %d\n", soma);
+    // exibir diagonal principal
+    for(int i = 0; i < 3; i++){
+        printf("%d ", m[i][i]);
+    }
 
     return 0;
 }

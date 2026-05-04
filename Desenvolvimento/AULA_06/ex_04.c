@@ -1,23 +1,18 @@
 #include <stdio.h>
 
 int main() {
-    int v[6];
-    int i, maior;
+    int m[4][4], cont = 0;
 
-    for(i = 0; i < 6; i++) {
-        printf("Digite o numero %d: ", i + 1);
-        scanf("%d", &v[i]);
-    }
-
-    maior = v[0];
-
-    for(i = 1; i < 6; i++) {
-        if(v[i] > maior) {
-            maior = v[i];
+    for(int i = 0; i < 4; i++){
+        for(int j = 0; j < 4; j++){
+            scanf("%d", &m[i][j]);
+            if(m[i][j] > 10){
+                cont++;
+            }
         }
     }
 
-    printf("\nMaior valor: %d\n", maior);
+    printf("Quantidade > 10: %d\n", cont);
 
     return 0;
 }

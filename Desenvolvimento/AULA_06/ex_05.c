@@ -1,23 +1,21 @@
 #include <stdio.h>
 
 int main() {
-    int v[6];
-    int i, menor;
+    int m[3][3];
 
-    for(i = 0; i < 6; i++) {
-        printf("Digite o numero %d: ", i + 1);
-        scanf("%d", &v[i]);
-    }
-
-    menor = v[0];
-
-    for(i = 1; i < 6; i++) {
-        if(v[i] < menor) {
-            menor = v[i];
+    for(int i = 0; i < 3; i++){
+        for(int j = 0; j < 3; j++){
+            scanf("%d", &m[i][j]);
         }
     }
 
-    printf("\nMenor valor: %d\n", menor);
+    for(int i = 0; i < 3; i++){
+        int soma = 0;
+        for(int j = 0; j < 3; j++){
+            soma += m[i][j];
+        }
+        printf("Linha %d: %d\n", i, soma);
+    }
 
     return 0;
 }

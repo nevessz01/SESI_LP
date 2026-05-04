@@ -1,18 +1,19 @@
 #include <stdio.h>
 
 int main() {
-    float n[10], soma = 0, media;
-    int i;
+    int m[5][5], soma = 0;
+    
+    for(int i = 0; i < 5; i++){
+        for(int j = 0; j < 5; j++){
+            scanf("%d", &m[i][j]);
 
-    printf("Digite 10 numeros:\n");
-    for(i = 0; i < 10; i++) {
-        printf("%d. Numero: ", i+1);
-        scanf("%f", &n[i]);
-        soma += n[i];
+            if(i + j == 4){
+                soma += m[i][j];
+            }
+        }
     }
 
-    media = soma / 10; 
-    printf("A media eh: %.2f\n", media); 
+    printf("Soma diagonal secundaria: %d\n", soma);
 
     return 0;
 }

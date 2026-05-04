@@ -1,20 +1,31 @@
 #include <stdio.h>
 
 int main() {
-    int v[5];
-    int i;
+	int matriz[3][3];
 
-    for(i = 0; i < 5; i++) {
-        printf("Digite o numero %d: ", i + 1);
-        scanf("%d", &v[i]);
-    }
+	// 	printf("Digite valor de linha: %i, Coluna: %i: ", 1,1 );
+	// 	scanf("%i", &matriz[0][0]);
 
-    printf("\nValores digitados:\n");
-    for(i = 0; i < 5; i++) {
-        printf("%d ", v[i]);
-    }
+	// 	printf("\n %i", matriz[0][0]);
 
-    printf("\n");
 
-    return 0;
+	for(int l=0; l< 3; l++) {
+
+		for(int c=0; c< 3; c++) {
+			printf("Digite valor de linha: %i, Coluna: %i: ", l +1, c+1);
+			scanf("%i", &matriz[l][c]);
+		}
+
+	}
+
+
+	for(int l=0; l< 3; l++) {
+		for(int c=0; c< 3; c++) {
+			printf(" | %i", matriz[l][c]);
+		}
+		printf("\n");
+	}
+
+
+
 }
